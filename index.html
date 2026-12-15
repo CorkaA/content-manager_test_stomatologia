@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акция - Профессиональная гигиена зубов + отбеливание системой Opalescence | Стоматология</title>
+    <link rel="icon" href="./images/icon.svg" type="image/svg+xml">
+    
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body class="page">
+    <main class="page__main main">
+
+        <!-- Блок 1: акция и форма -->
+        <section class="promo">
+            <div class="promo__grid">
+                <figure class="promo__figure figure figure-desctop">
+                    <img
+                        class="figure__image"
+                        src="./images/promo.jpg"
+                        alt="Профессиональная гигиена зубов + отбеливание системой Opalescence"
+                    >
+                </figure>
+
+                <!-- Акция -->
+                <div class="promo__content">
+                    <p class="promo__tag">Акция</p>
+
+                    <h1 class="promo__title">
+                        Профессиональная гигиена зубов + 
+                        отбеливание системой Opalescence всего за
+                        <span class="promo__price">9900 руб.</span>
+                    </h1>
+
+                    <p class="promo__deadline">
+                        Срок действия акции с
+                        <time class="promo__date" datetime="2013-12-01">01.12.2013</time> 
+                        г. до
+                        <time class="promo__date" datetime="2014-01-01">01.01.2014</time> 
+                        г.
+                    </p>
+
+                    <figure class="promo__figure figure figure-mobile">
+                        <img
+                            class="figure__image"
+                            src="./images/promo.jpg"
+                            alt="Профессиональная гигиена зубов + отбеливание системой Opalescence"
+                        >
+                    </figure>
+
+                    <div class="promo__slogan-row">
+                        <p class="promo__slogan">
+                            Сделайте свою улыбку неотразимой и привлекательной
+                        </p>
+
+                        <img
+                            class="promo__arrow"
+                            src="./images/arrow-form.svg"
+                            alt=""
+                            aria-hidden="true"
+                        >
+                    </div>
+                </div>
+
+                <!-- Форма -->
+                <section class="promo__form form" aria-labelledby="promo-form-title">
+                    <h2 class="form__title" id="promo-form-title">Участвовать в акции</h2>
+
+                    <p class="form__text">
+                        Для того чтобы принять участие в акции позвоните нам:
+                        <a class="form__phone" href="tel:+78121234567">(812) 123-45-67</a>
+                        или оставьте ваш телефон:
+                    </p>
+
+                    <form class="form__body" action="#" method="post">
+                        <label class="form__field">
+                            <span class="form__label visually-hidden">Имя фамилия</span>
+                            <input 
+                                class="form__input" 
+                                type="text" 
+                                name="name" 
+                                placeholder="Имя Фамилия" 
+                                autocomplete="name"
+                                required
+                            >
+                        </label>
+
+                        <label class="form__field">
+                            <span class="form__label visually-hidden">Контактный телефон</span>
+                            <input 
+                                class="form__input" 
+                                type="tel" 
+                                name="phone" 
+                                placeholder="Контактный телефон" 
+                                autocomplete="tel"
+                                required
+                            >
+                        </label>
+
+                        <button class="form__submit" type="submit">Отправить заявку</button>
+                    </form>
+                </section>
+
+            </div>
+        </section>
+
+        <!-- Блок 2: Колонки с инфо, специалисты, отзывы, преимущества -->
+        <section class="info">
+            <div class="info__grid">
+
+                <!-- Преимущества Opalescence и специалисты -->
+                <div class="info__col">
+                    <section class="advantages" aria-labelledby="advantages-title">
+                        <h2 class="advantages__title" id="advantages-title">Преимущества Opalescence:</h2>
+
+                        <ul class="advantages__list">
+                            <li class="advantages__item">Безопасность.</li>
+                            <li class="advantages__item">Нейтральный pH геля не изменяет структуру зуба.</li>
+                            <li class="advantages__item">Вода в составе геля не допускает обезвоживания зуба.</li>
+                            <li class="advantages__item">Защита десен.</li>
+                            <li class="advantages__item">Содержание фторидов уменьшает риск возникновения кариеса.</li>
+                            <li class="advantages__item">Быстрый и стойкий результат.</li>
+                        </ul>
+                    </section>
+
+                    <section class="doctors" aria-labelledby="doctors-title">
+                        <h2 class="doctors__title" id="doctors-title">Наши специалисты</h2>
+
+                        <div class="doctors__slider slider">
+                            <button class="slider__button slider__button--prev" type="button" aria-label="Предыдущий врач">
+                                <img
+                                    class="slider__arrow"
+                                    src="./images/arrow-left.svg"
+                                    alt=""
+                                >
+                            </button>
+
+                            <ul class="slider__list">
+                                <li class="slider__item doctor">
+                                    <figure class="doctor__figure figure">
+                                        <img
+                                            class="figure__image doctor__image"
+                                            src="./images/doctor-1.jpg"
+                                            alt="Иванов Иван Иванович"
+                                        >
+                                        <figcaption class="doctor__name doctor__caption">
+                                            Иванов Иван Иванович
+                                        </figcaption>
+                                    </figure>
+                                </li>
+
+                                <li class="slider__item doctor">
+                                    <figure class="doctor__figure figure">
+                                        <img
+                                            class="figure__image doctor__image big__image"
+                                            src="./images/doctor-2.jpg"
+                                            alt="Петров Петр Петрович"
+                                        >
+                                        <figcaption class="doctor__name doctor__caption">
+                                            Петров Петр Петрович
+                                        </figcaption>
+                                    </figure>
+                                </li>
+                            </ul>
+
+                            <button class="slider__button slider__button--next" type="button" aria-label="Следующий врач">
+                                <img
+                                    class="slider__arrow"
+                                    src="./images/arrow-right.svg"
+                                    alt=""
+                                >
+                            </button>
+                        </div>
+                    </section>                    
+                </div>
+
+                <!-- В стоимость входит и отзывы -->
+                <div class="info__col">
+                    <section class="included" aria-labelledby="included-title">
+                        <h2 class="included__title" id="included-title">В стоимость входит</h2>
+
+                        <ul class="included__list">
+                            <li class="included__item">профессиональная чистка зубов</li>
+                            <li class="included__item">отбеливание зубов системой Opalescence</li>
+                        </ul>
+                    </section>
+
+                    <section class="reviews" aria-labelledby="reviews-title">
+                        <h2 class="reviews__title" id="reviews-title">Отзывы о чистке зубов</h2>
+
+                        <ul class="reviews__list">
+                            <li class="reviews__item">
+                                <a class="reviews__link" href="#">
+                                    Сегодня была в вашей клинике, 
+                                    мне провели процедуру по снятию зубных отложений
+                                </a>
+                            </li>
+                            <li class="reviews__item">
+                                <a class="reviews__link" href="#">
+                                    В субботу была на чистке зубов (камни, налет)
+                                </a>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+
+                <!-- Преимущества -->
+                <div class="info__col">
+                    <section class="benefits" aria-labelledby="benefits-title">
+                        <h2 class="benefits__title" id="benefits-title">Наши преимущества</h2>
+
+                        <ul class="benefits__list">
+                            <li class="benefits__item">
+                                <span class="benefits__icon" aria-hidden="true">
+                                    <img 
+                                        src="./images/icon-guarantee-of-assistance.svg" 
+                                        alt="" 
+                                    >
+                                </span>
+                                <p class="benefits__text">
+                                    Гарантированное получение помощи при острой боли в день обращения
+                                </p>
+                            </li>
+
+                            <li class="benefits__item">
+                                <span class="benefits__icon" aria-hidden="true">
+                                    <img 
+                                        src="./images/icon-service-guarantee.svg" 
+                                        alt="" 
+                                    >
+                                </span>
+                                <p class="benefits__text">
+                                    Гарантия на все виды стоматологических услуг
+                                </p>
+                            </li>
+
+                            <li class="benefits__item">
+                                <span class="benefits__icon" aria-hidden="true">
+                                    <img 
+                                        src="./images/icon-dms.svg" 
+                                        alt="" 
+                                    >
+                                </span>
+                                <p class="benefits__text">
+                                    Обслуживание по ДМС
+                                </p>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
